@@ -8,3 +8,54 @@
   fbq('init','1726442425123804');
   fbq('track','PageView');
 })();
+
+
+// Carrossel desktop dos palestrantes
+(() => {
+  const viewport = document.querySelector('.carousel-viewport');
+  const track = document.querySelector('.carousel-track');
+  const prev = document.querySelector('.carousel-prev');
+  const next = document.querySelector('.carousel-next');
+  if (!viewport || !track || !prev || !next) return;
+  const cards = Array.from(track.children);
+  let index = 0;
+
+  function stepSize() {
+    if (cards.length < 2) return cards[0]?.getBoundingClientRect().width || 0;
+    const a = cards[0].getBoundingClientRect();
+    const b = cards[1].getBoundingClientRect();
+    return b.left - a.left;
+  }
+
+  function visibleCount() {
+    return window.innerWidth > 600 ? 5 : 1;
+  }
+
+  function maxIndex() {
+    return Math.max(0, cards.length - visibleCount());
+  }
+
+  function update() {
+    const step = stepSize();
+    track.style.transform = `translateX(${-index * step}px)`;
+    prev.disabled = index <= 0;
+    next.disabled = index >= maxIndex();
+  }
+
+  prev.addEventListener('click', () => {
+    index = Math.max(0, index - 1);
+    update();
+  });
+
+  next.addEventListener('click', () => {
+    index = Math.min(maxIndex(), index + 1);
+    update();
+  });
+
+  window.addEventListener('resize', () => {
+    index = Math.min(index, maxIndex());
+    update();
+  });
+
+  update();
+})();
