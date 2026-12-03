@@ -6,3 +6,29 @@
 @media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
 
 @media(min-width:601px){.pain .headline em{color:inherit}}
+
+/* Revisão 2 — exclusivamente desktop e tablet. */
+.ticker-dot{font-weight:inherit}
+@media(min-width:601px){
+  .hero-cta{width:65%;max-width:350px}
+  .hero-cta .cta{font-size:clamp(9px,1.15vw,19px);padding:.7em .5em}
+  .ticker-shell{padding:1.55vw 0 1.2vw}
+  .ticker{height:clamp(22px,2.65vw,43px);font-size:clamp(9px,1.08vw,18px)}
+  .ticker-dot{color:var(--gold);font-size:1.65em;line-height:0;vertical-align:-.085em;font-weight:800}
+  .pain{padding:10.3vw 0 8.3vw}
+  .pain .wrap{position:relative}
+  .speakers .stage-emphasis{display:block;color:var(--gold)}
+  .eight li:nth-child(4) span{font-size:clamp(5px,.49vw,8.5px)}
+  .final-cta{width:55%;max-width:730px}
+  .final-cta .cta{font-size:clamp(12px,1.47vw,24px);padding:.7em .65em}
+  .faq-list{width:80%;max-width:950px;margin-inline:auto}
+  .faq summary{font-size:clamp(10px,1.13vw,18px);padding:.85vw 1.55vw}
+  .faq details p{font-size:clamp(10px,.96vw,15px);padding:0 1.55vw 1vw}
+}
+@media(min-width:1800px){.pain{padding:155px 0 130px}}
+@media(min-width:601px){
+  /* Keep title and button clear of portraits and logo, even with fallback fonts. */
+  .hero h1{font-size:clamp(27px,4.85vw,87px);line-height:1.12}
+  .hero-cta{width:59%}
+  .hero-cta .cta{font-size:clamp(8px,1.03vw,18px)}
+}
