@@ -77,3 +77,18 @@
 @media(max-width:600px){.pain-heading-mobile{display:inline!important}.pain-heading-desktop{display:none!important}}
 
 @media(min-width:601px){.hero-desktop-copy{top:9.4vw;width:36%}.hero-desktop-copy h1{margin:0 0 1.1vw}.hero-title-art{width:34.8vw;height:auto;max-width:none}.hero-desktop-copy h2{margin-top:0}.pain-title-art{width:61.2vw;max-width:100%;height:auto}}
+
+/* V8 — ajustes exclusivos do mobile; desktop V7 preservado. */
+@media (max-width:600px){
+  .mobile-speakers-carousel{margin-top:6.5vw;display:grid;grid-template-columns:32px minmax(0,1fr) 32px;gap:8px;align-items:center;}
+  .mobile-carousel-track{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;min-width:0;}
+  .mobile-speaker-card{min-width:0;text-align:center;}
+  .mobile-speaker-card:nth-child(n+3){display:none;}
+  .mobile-speaker-card img{width:100%;height:auto;aspect-ratio:353/440;object-fit:contain;display:block;}
+  .mobile-speaker-card h3{font-size:clamp(11px,3.15vw,17px);font-weight:800;line-height:1.2;margin:8px 0 4px;overflow-wrap:anywhere;}
+  .mobile-speaker-card p{font:400 clamp(10px,2.55vw,14px)/1.3 var(--body);color:#eee;margin:0;min-height:4.2em;overflow-wrap:anywhere;}
+  .mobile-carousel-arrow{width:32px;height:32px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;background:#0a0e15;color:var(--gold);font-size:18px;cursor:pointer;padding:0;}
+  .mobile-carousel-arrow:focus-visible{outline:2px solid #fff;outline-offset:2px;}
+  .faq summary{font-weight:700;}
+  .faq details p{font-weight:400;}
+}

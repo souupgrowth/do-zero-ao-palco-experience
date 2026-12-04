@@ -19,3 +19,12 @@
   next.addEventListener('click', () => track.append(track.firstElementChild));
   prev.addEventListener('click', () => track.prepend(track.lastElementChild));
 })();
+
+// V8 — carrossel independente para mobile, sem animação automática.
+(() => {
+  const root = document.querySelector('.mobile-speakers-carousel');
+  if (!root) return;
+  const track = root.querySelector('.mobile-carousel-track');
+  root.querySelector('.mobile-carousel-next').addEventListener('click', () => track.append(track.firstElementChild));
+  root.querySelector('.mobile-carousel-prev').addEventListener('click', () => track.prepend(track.lastElementChild));
+})();
