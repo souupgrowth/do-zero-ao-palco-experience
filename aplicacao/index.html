@@ -1,1 +1,125 @@
-
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1528">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Aplicação | Do Zero ao Palco Summit</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1528;--panel:#121f35;--field:#0c172a;--gold:#dfbe80;--text:#f5f3ef;--muted:#b7c2d3;--line:#37455c}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at top,#203453 0%,var(--bg) 48%);color:var(--text);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+    main{max-width:690px;margin:auto;padding:40px 18px 34px}
+    header{text-align:center;margin:0 0 28px}
+    .brand{font-size:clamp(24px,5.2vw,34px);font-weight:900;line-height:1.02;letter-spacing:-.04em}
+    .summit{display:block;color:var(--gold);font-weight:750;font-size:12px;letter-spacing:.4em;margin:10px 0 26px}
+    .eyebrow{color:var(--gold);font-size:11px;font-weight:750;letter-spacing:.16em;text-transform:uppercase}
+    h1{font-size:clamp(30px,6vw,46px);line-height:1.1;letter-spacing:-.04em;margin:12px 0 14px}
+    header p{max-width:520px;margin:0 auto;color:var(--muted)}
+    .duration{display:inline-block;margin-top:18px;color:var(--gold);font-size:12px;border:1px solid #746446;padding:5px 12px;border-radius:100px}
+    form{padding:clamp(18px,4vw,34px);background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 60px #0003}
+    section+section{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+    h2{margin:0 0 18px;font-size:13px;text-transform:uppercase;color:var(--gold);letter-spacing:.13em}
+    .field{margin:0 0 19px}.field:last-child{margin-bottom:0}
+    label{display:block;margin:0 0 7px;font-size:15px;font-weight:650}
+    .optional{color:var(--muted);font-size:12px;font-weight:400}
+    input,select{width:100%;min-height:52px;background:var(--field);border:1px solid var(--line);border-radius:9px;color:var(--text);font:inherit;padding:12px;outline:none}
+    input::placeholder{color:#9aa8bd}select{padding-right:8px}select:invalid{color:#a8b4c8}option{color:var(--text);background:var(--field)}
+    input:focus,select:focus,button:focus-visible{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:2px}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.two .field:last-child{margin-bottom:19px}
+    .privacy{font-size:12px;line-height:1.6;color:var(--muted);margin:24px 0 16px}
+    .privacy a{color:var(--gold)}
+    button{width:100%;min-height:57px;border:1px solid transparent;border-radius:9px;background:linear-gradient(110deg,#e9ca8d,#c9a363);color:#131b28;font:800 15px/1.3 system-ui,sans-serif;letter-spacing:.045em;cursor:pointer;padding:15px}
+    button:hover{filter:brightness(1.08)}button:disabled{opacity:.65;cursor:wait}
+    .next{text-align:center;color:var(--muted);font-size:12px;margin:12px 0 0}
+    footer{text-align:center;color:#9cabc1;font-size:11px;letter-spacing:.1em;margin-top:24px}
+    @media(max-width:520px){main{padding:28px 12px}.two{grid-template-columns:1fr}.two .field:last-child{margin-bottom:0}form{border-radius:13px}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">DO ZERO AO PALCO<span class="summit">SUMMIT</span></div>
+    <div class="eyebrow">Mentoria pessoal e personalizada</div>
+    <h1>Seu próximo nível começa aqui.</h1>
+    <p>Queremos conhecer seu momento, seus desafios e seus objetivos para entender como a mentoria pode contribuir para a sua evolução pessoal e profissional.</p>
+    <span class="duration">11 perguntas · cerca de 2 a 3 minutos</span>
+  </header>
+  <form id="application" action="https://formsubmit.co/souupcompany@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="Nova aplicação | Mentoria Do Zero ao Palco">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="https://chat.whatsapp.com/IIpIZo9pMbrFme1WZCBVG6?s=qt&amp;p=i&amp;iam=2">
+    <input type="hidden" name="_url" id="form-url" value="">
+    <div hidden aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+    <section aria-labelledby="identificacao">
+      <h2 id="identificacao">01 / Identificação</h2>
+      <div class="field"><label for="nome">Nome completo</label><input id="nome" name="Nome completo" autocomplete="name" placeholder="Seu nome e sobrenome" maxlength="150" required></div>
+      <div class="two">
+        <div class="field"><label for="whatsapp">WhatsApp</label><input type="tel" id="whatsapp" name="WhatsApp" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000" maxlength="25" required></div>
+        <div class="field"><label for="instagram">Instagram <span class="optional">(opcional)</span></label><input id="instagram" name="Instagram" placeholder="@seuperfil" maxlength="150" autocapitalize="none" spellcheck="false"></div>
+      </div>
+      <div class="field"><label for="email">E-mail</label><input type="email" id="email" name="email" autocomplete="email" placeholder="Seu melhor e-mail" maxlength="254" required></div>
+    </section>
+    <section aria-labelledby="perfil">
+      <h2 id="perfil">02 / Perfil profissional</h2>
+      <div class="field"><label for="ocupacao">Qual é sua ocupação atual?</label><select id="ocupacao" name="Ocupação atual" required>
+        <option value="" disabled selected>Selecione uma opção</option>
+        <option>Empresário(a)</option><option>Empreendedor(a)</option><option>Profissional liberal</option><option>Executivo(a) ou gestor(a)</option><option>Palestrante ou mentor(a)</option><option>Colaborador(a) de uma empresa</option><option>Em transição de carreira</option><option>Outros</option>
+      </select></div>
+      <div class="field"><label for="renda">Qual é sua renda mensal pessoal atualmente?</label><select id="renda" name="Renda mensal pessoal" required>
+        <option value="" disabled selected>Selecione uma opção</option>
+        <option>Até R$ 5 mil</option><option>Acima de R$ 5 mil até R$ 10 mil</option><option>Acima de R$ 10 mil até R$ 20 mil</option><option>Acima de R$ 20 mil até R$ 50 mil</option><option>Acima de R$ 50 mil</option><option>Prefiro não informar</option>
+      </select></div>
+    </section>
+    <section aria-labelledby="momento">
+      <h2 id="momento">03 / Seu momento atual</h2>
+      <div class="field"><label for="desafio">Qual é seu maior desafio hoje?</label><select id="desafio" name="Maior desafio" required>
+        <option value="" disabled selected>Selecione uma opção</option>
+        <option>Desenvolver minha autoconfiança</option><option>Melhorar minha comunicação</option><option>Perder o medo de falar em público</option><option>Construir meu posicionamento</option><option>Ser reconhecido como autoridade</option><option>Transformar meu conhecimento em negócio</option><option>Desenvolver minha liderança</option><option>Encontrar clareza e direção profissional</option>
+      </select></div>
+      <div class="field"><label for="publico">Como você se sente ao falar em público?</label><select id="publico" name="Como se sente ao falar em público" required>
+        <option value="" disabled selected>Selecione uma opção</option>
+        <option>Seguro e preparado</option><option>Consigo falar, mas preciso melhorar</option><option>Fico inseguro e nervoso</option><option>Evito falar em público</option><option>Nunca tive essa experiência</option>
+      </select></div>
+      <div class="field"><label for="historia">Você acredita que possui conhecimento ou uma história que poderia impactar outras pessoas?</label><select id="historia" name="Potencial de impacto" required>
+        <option value="" disabled selected>Selecione uma opção</option>
+        <option>Sim, tenho clareza sobre isso</option><option>Sim, mas preciso estruturar minha mensagem</option><option>Acredito que sim, mas ainda não identifiquei meu potencial</option><option>Ainda não sei</option>
+      </select></div>
+    </section>
+    <section aria-labelledby="objetivos">
+      <h2 id="objetivos">04 / Seus objetivos</h2>
+      <div class="field"><label for="transformacao">Qual transformação você mais deseja alcançar?</label><select id="transformacao" name="Transformação desejada" required>
+        <option value="" disabled selected>Selecione uma opção</option>
+        <option>Desenvolver minha imagem e meu posicionamento</option><option>Tornar-me palestrante</option><option>Melhorar minha comunicação e influência</option><option>Aumentar minha autoridade profissional</option><option>Ampliar meus resultados financeiros</option><option>Transformar minha experiência em um produto ou negócio</option><option>Desenvolver meu potencial pessoal e profissional</option>
+      </select></div>
+      <div class="field"><label for="prazo">Em quanto tempo você deseja começar essa transformação?</label><select id="prazo" name="Prazo para começar" required>
+        <option value="" disabled selected>Selecione uma opção</option>
+        <option>Imediatamente</option><option>Nos próximos 30 dias</option><option>Nos próximos 3 meses</option><option>Ainda estou avaliando</option>
+      </select></div>
+    </section>
+    <p class="privacy">Suas respostas serão utilizadas pela equipe Do Zero ao Palco para analisar sua aplicação e tratar da mentoria. O envio é processado pelo FormSubmit, que informa manter as respostas por até 30 dias. Dúvidas sobre seus dados: <a href="mailto:souupcompany@gmail.com">souupcompany@gmail.com</a>. Ao entrar no grupo de WhatsApp, seu número poderá ficar visível a outros participantes.</p>
+    <button id="send" type="submit">ENVIAR MINHA APLICAÇÃO</button>
+    <p class="next" id="status" role="status" aria-live="polite">Após o envio, você será direcionado ao grupo oficial do WhatsApp para receber mais informações. O envio não garante aprovação.</p>
+  </form>
+  <footer>DO ZERO AO PALCO · SUMMIT</footer>
+</main>
+<script>
+  const form = document.getElementById('application');
+  const send = document.getElementById('send');
+  const status = document.getElementById('status');
+  const initial = status.textContent;
+  document.getElementById('form-url').value = window.location.href.split(/[?#]/)[0];
+  form.addEventListener('submit', () => {
+    send.disabled = true;
+    send.textContent = 'ENVIANDO...';
+    status.textContent = 'Enviando suas respostas. Você poderá precisar confirmar a verificação de segurança.';
+  });
+  window.addEventListener('pageshow', () => {
+    send.disabled = false;
+    send.textContent = 'ENVIAR MINHA APLICAÇÃO';
+    status.textContent = initial;
+  });
+</script>
+</body>
+</html>
